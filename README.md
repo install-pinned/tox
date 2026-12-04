@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install tox from PyPI
-        uses: install-pinned/tox@c9c64ac43454847ed67284fd4c2e894d9ebc62b0  # 4.67.19
+        uses: install-pinned/tox@bce67d2e3abb7fe06cf8c5ad6087862c3ddf7ea2  # 4.67.20
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
